@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://distrakt.github.io/WebMidiEditors/sitemap.xml
