@@ -3,7 +3,7 @@
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252"><title>David's MIDI Spec</title>
 
 <meta content="MSHTML 6.00.2800.1515" name="GENERATOR"></head>
-<body bgcolor="#ffffe0"><a href="http://www.srm.com/qtma/index.html"><img src="./index_files/qtma.gif" border="2"></a> <!--.. created April 1994-->
+<body bgcolor="#ffffe0"><a href="http://www.srm.com/qtma/index.html"><img src="./davids-midi-spec-files/qtma.gif" border="2"></a> <!--.. created April 1994-->
 <center>
 <p>
 </p><h1>David's MIDI Spec</h1></center>
@@ -31,7 +31,7 @@ are addressed as 0 to 15.
 </p><p>The MIDI bus operates in a one-way fashion; generally a computer and MIDI 
 setup looks like this. 
 </p><p>
-</p><center><img src="./index_files/DMSfig1.gif" border="2"></center>
+</p><center><img src="./davids-midi-spec-files/DMSfig1.gif" border="2"></center>
 <p>Each wire is one-way. The computer, therefore, receives no information from 
 the two sound modules. 
 </p><p><b>Message Formats</b><br>Messages consist of a byte stream. Bytes with the 
@@ -42,7 +42,7 @@ mode. Using the same status byte for multiple data messages is referred to as
 chart below, the letter 'c' is used to represent a channel nibble in a status 
 byte. 
 </p><p>
-</p><center><img src="./index_files/DMStable1.gif" border="2"></center>
+</p><center><img src="./davids-midi-spec-files/DMStable1.gif" border="2"></center>
 <p><b><i>Note On, Note Off</i></b><br>The pitch is in the range 0 to 127, where 
 Middle C is pitch number 60. Values outside the range of the instrument, or the 
 particular sound, are octave-shifted into range. The "velocity" is how quickly, 
@@ -61,7 +61,7 @@ Controllers are numbered from 0 to 121, and some of them have defined purposes.
 The values 122-127 are reserved in the controller-change message for special 
 mode messages. 
 </p><p>
-</p><center><img src="./index_files/DMStable2.gif" border="2"></center>
+</p><center><img src="./davids-midi-spec-files/DMStable2.gif" border="2"></center>
 <p>Note that "MSB" and "LSB" refer to 7-bit values. 
 </p><p><b><i>Program Change</i></b><br>A sound module may switch easily between as 
 many as 128 different programmed sounds, numbered 0 to 127. 
