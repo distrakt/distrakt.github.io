@@ -19,17 +19,17 @@ __Example Virtual Support Sheet__
 
 
 
-## Provide Virtual MIDI Ports!
+## Provide Virtual MIDI Ports...
 
 * When I plug in a modern-ish USB synthesizer, say a Blofeld or a DeepMind, its midi source and destination appear immediately, ready to connect.
 
-* I'd like the Standalone version of a virtual instrument to work the same way!
+* I'd like the Standalone version of a virtual instrument to work the same way! You'd launch the app, and its midi sources and destinations would be ready for action.
 
 * Workarounds:
 
   * You can create "IAC" virtual buses in Audio MIDI Setup... and you'll need two for each synth, and hook everything up just right, on each laptop you use.
 
-  * In theory a nice AU Host app would solve this, and save your whole virtual setup with a cluster of MIDI cables to connect to, but I have not found such a tool.
+  * In theory a nice AU Host app would solve this, and save your whole virtual setup with a cluster of MIDI cables to connect to. Plogue Bidule looks promising, if a bit overwrought. 
 
 * JUCE
 
