@@ -11,11 +11,12 @@ __Example Virtual Support Sheet__
 
 | Feature | Original | Virtual / Notes |
 | --- | --- | --- |
-| Device Modes | Single, Multi, Drumkit | All |
+| Device Modes | Single, Multi, Drumkit | All supported |
 | CC Parameter Changes | Most sound parameters, omni/poly/mono |  Sound params only|
 | CC Parameter Sends| Knobs did not send CC| Editor knobs send CC |
 | Sysex Parameter Changes | Sound params also had sysex equivalents | Supported only on channel 1 |
 | Sysex Patch Data | Receive single patch, receive bank, respond to single patch request, respond to bank request | Receive single patch only, does not support request |
+| Emulation | | examples: Hardware emulation runs classic or gligli firmware __or__ Handcoded cleanroom based on user manual and lots of coffee __or__ Translated roms to C++ and took it from there |
 
 
 
