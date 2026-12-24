@@ -8,6 +8,7 @@ I love software and virtual instruments! I had a hand in some quite early ones, 
 Some virtual instruments are firmware-faithful; others are more pragmatic. It's helpful to document the intent and expectations, perhaps like the old Midi Implementation Sheet. Here's a made-up example; yours might have other rows of interest.
 
 __Example Virtual Support Sheet__
+
 | Feature | Original | Virtual / Notes |
 | --- | --- | --- |
 | Device Modes | Single, Multi, Drumkit | All |
