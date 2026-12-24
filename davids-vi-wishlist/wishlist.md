@@ -49,17 +49,17 @@ __Example Virtual Support Sheet__
 
   * In the modern software world, those limitations are historically interesting, of course, and fun to get just right.
 
-  * But a useful new mode, now possible to add, I feel, would be "Straight Up 16 Channel Mode".
+  * But a useful new mode, now possible to add, I feel, would be __"Straight Up 16 Channel Mode"__.
 
     * Single instance
 
-    * Shared Soundbank
+    * Shared soundbanks
 
-    * Shared output audio. (CC 7 to mix)
+    * Shared output audio. (CC 7/10 to mix)
 
     * Each of the 16 channels is live, and can receive notes, program change, and expression
 
-    * (There's a corner case for devices with nonchannelized sysex messages. Fine. Route to channel 1.)
+    * (There's a corner cases. For example, devices with nonchannelized sysex messages. Fine. Route to channel 1. Judgment call.)
 
     * Expanded or unlimited polyphony.
 
