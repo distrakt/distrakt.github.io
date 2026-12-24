@@ -1,7 +1,7 @@
 
 # David's Virtual Instrument Wish List
 
-I love software and virtual instruments! I had a hand in some quite early ones, including a sample player on the Apple //e, a commercial sequencer in 1986, and Apple's first software synthesizer shipped in QuickTime 2.0. I get it. The exciting part is waveforms. That's why we're here. This Wish List is, alas, mostly about plumbing. But even the most beautiful fixtures still need excellent plumbing.
+I love software and virtual instruments! I had a hand in some quite early ones, including a sample player on the Apple //e, and Apple's first software synthesizer shipped in QuickTime 2.0. I get it. The exciting part is waveforms. That's why we're here. This Wish List is, alas, mostly about plumbing. But even the most beautiful fixtures still need excellent plumbing.
 
 ## Document MIDI Implementation
 
