@@ -18,6 +18,7 @@ __Example Virtual Support Sheet__
 | Sysex Patch Data | Receive single patch, receive bank, respond to single patch request, respond to bank request | Receive single patch only, does not support request |
 | Emulation | | examples: Hardware emulation runs classic or gligli firmware __or__ Handcoded cleanroom based on user manual and lots of coffee __or__ Translated roms to C++ and took it from there |
 
+And... Please do consider emulating the full original sysex request/dump/&c, for maximum compatibility with the original.
 
 
 ## Provide Virtual MIDI Ports...
