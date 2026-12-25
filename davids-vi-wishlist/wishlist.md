@@ -65,6 +65,6 @@ And... Please do consider emulating the full original sysex request/dump/&c, for
 
     * Expanded or unlimited polyphony.
 
-  * Workaround: And sure, as a user, you can click up 16 instances or as many as you like... it's true. But there's no reason we shouldn't all enjoy the benefits of modern plumbing.
+  * Workaround: And sure, as a user, you can click up 16 instances or as many as you like... it's true. But there's no reason we shouldn't all enjoy the _convenience_ of modern plumbing.
 
 dvb 2026-12-24
